@@ -43,8 +43,8 @@ Use `.claude/skills/` inside a repository instead to share it with your team.
 ### Claude.ai and the Claude desktop app
 
 1. Download `ste-ears-writing.zip` from the [latest release](https://github.com/polarispixels/ste-ears-writing/releases/latest).
-2. Go to **Settings > Capabilities** and make sure Skills are turned on.
-3. Under **Skills**, choose **Upload skill** and select the zip.
+2. Go to **Settings > Plugins**.
+3. Choose **Add > Upload plugin** and select the zip.
 
 Skills require a paid Claude plan with code execution turned on.
 
