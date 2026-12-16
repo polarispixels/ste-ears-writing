@@ -1,0 +1,12 @@
+{
+  "name": "polarispixels",
+  "owner": { "name": "Ryan Grissinger (Polaris Pixels)" },
+  "plugins": [
+    {
+      "name": "ste-ears-writing",
+      "source": "./",
+      "description": "Rewrite or review instructions, prompts, SOPs and specs with Simplified Technical English (procedures) and EARS (requirements).",
+      "version": "1.0.0"
+    }
+  ]
+}
