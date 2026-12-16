@@ -1,6 +1,9 @@
 {
   "name": "polarispixels",
-  "owner": { "name": "Ryan Grissinger (Polaris Pixels)" },
+  "description": "Claude skills by Ryan Grissinger (Polaris Pixels).",
+  "owner": {
+    "name": "Ryan Grissinger (Polaris Pixels)"
+  },
   "plugins": [
     {
       "name": "ste-ears-writing",
