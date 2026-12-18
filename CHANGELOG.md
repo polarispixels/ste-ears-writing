@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- README: References section with official and primary sources for STE (ASD-STE100, STEMG) and EARS (Mavin et al. 2009, ISO/IEC/IEEE 29148, INCOSE).
+
 ## [1.0.1] - 2026-12-16
 
 ### Changed
