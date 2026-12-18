@@ -72,6 +72,23 @@ See [examples/](examples/) for full before and after rewrites:
 - It is not the official ASD-STE100 standard and does not include the official controlled dictionary (about 900 approved words). If you have the dictionary, tell Claude to follow its approved words. You can request the standard free from ASD at [asd-ste100.org](https://www.asd-ste100.org).
 - It is not for marketing, persuasive writing, fiction, or emails in your own voice. These standards remove voice on purpose.
 
+## References
+
+### Simplified Technical English
+
+- [ASD-STE100 official site](https://www.asd-ste100.org), run by ASD's Simplified Technical English Maintenance Group (STEMG).
+- [STE downloads](https://www.asd-ste100.org/STE_downloads.html). The current specification, Issue 9 (January 2025), is free on request.
+- [tekom](https://www.tekom.de), the European association for technical communication, which runs STE training.
+- [Plain language guides](https://digital.gov/guides/plain-language) from Digital.gov (formerly PlainLanguage.gov), the US federal plain language guidance.
+
+### EARS and requirements
+
+- Mavin, A., Wilkinson, P., Harwood, A. and Novak, M. "Easy Approach to Requirements Syntax (EARS)." 17th IEEE International Requirements Engineering Conference (RE'09), 2009, pp. 317-322. [doi:10.1109/RE.2009.9](https://doi.org/10.1109/RE.2009.9)
+- [EARS summary by Alistair Mavin](https://alistairmavin.com/ears/), the canonical description of the patterns.
+- [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html), Systems and software engineering, Life cycle processes, Requirements engineering.
+- [INCOSE Requirements Working Group](https://www.incose.org/group/requirements-working-group/), publisher of the INCOSE Guide to Writing Requirements. A free [v4 summary sheet](https://www.incose.org/docs/default-source/working-groups/requirements-wg/guidetowritingrequirements/incose_rwg_gtwr_v4_summary_sheet.pdf) is available.
+- [Adopting the EARS Notation to Improve Requirements Engineering](https://www.jamasoftware.com/requirements-management-guide/writing-requirements/adopting-the-ears-notation-to-improve-requirements-engineering/) (Jama Software), a practical primer.
+
 ## Credits and trademarks
 
 ASD-STE100 is a specification of ASD (Aerospace, Security and Defence Industries Association of Europe), and STE and ASD-STE100 are its trademarks. This project is independent. It is not affiliated with, reviewed by, or endorsed by ASD. It applies the publicly described core writing principles and does not reproduce the specification.
